@@ -1,0 +1,12 @@
+{
+ "majority": {
+  "predicts": "Shih-Tzu",
+  "test_acc": 0.11851851851851852
+ },
+ "logreg_pixels": {
+  "C": 0.001,
+  "val_acc": 0.21851851851851853,
+  "train_acc": 0.5572337042925278,
+  "test_acc": 0.17777777777777778
+ }
+}

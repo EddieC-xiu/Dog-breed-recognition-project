@@ -1,0 +1,34 @@
+方法 A: 2,236,682 个参数，其中 12,810 个参与训练
+训练图片 1258 张，augment=False，设备 mps
+epoch  1  train loss 1.169 acc 0.580  |  val loss 0.682 acc 0.748 *
+epoch  2  train loss 0.591 acc 0.780  |  val loss 0.507 acc 0.826 *
+epoch  3  train loss 0.477 acc 0.823  |  val loss 0.498 acc 0.819
+epoch  4  train loss 0.422 acc 0.840  |  val loss 0.494 acc 0.800
+epoch  5  train loss 0.405 acc 0.851  |  val loss 0.464 acc 0.815
+epoch  6  train loss 0.345 acc 0.884  |  val loss 0.501 acc 0.800
+epoch  7  train loss 0.326 acc 0.880  |  val loss 0.469 acc 0.796
+epoch  8  train loss 0.318 acc 0.882  |  val loss 0.456 acc 0.815
+epoch  9  train loss 0.295 acc 0.894  |  val loss 0.496 acc 0.793
+epoch 10  train loss 0.279 acc 0.901  |  val loss 0.450 acc 0.811
+epoch 11  train loss 0.267 acc 0.910  |  val loss 0.483 acc 0.796
+epoch 12  train loss 0.278 acc 0.886  |  val loss 0.507 acc 0.819
+epoch 13  train loss 0.240 acc 0.921  |  val loss 0.478 acc 0.789
+epoch 14  train loss 0.228 acc 0.930  |  val loss 0.467 acc 0.781
+epoch 15  train loss 0.229 acc 0.921  |  val loss 0.486 acc 0.807
+
+最好的 epoch: 2（val acc 0.826），训练用时 34s
+测试集准确率: 0.826   macro precision 0.840  macro recall 0.815
+
+各品种 recall（被认对的比例）:
+  Eskimo_dog           0.32
+  malamute             0.63
+  Lhasa                0.68
+  Norfolk_terrier      0.88
+  Norwich_terrier      0.89
+  Siberian_husky       0.90
+  Labrador_retriever   0.92
+  golden_retriever     0.95
+  Shih-Tzu             0.97
+  pug                  1.00
+
+结果已保存: results/A_aug0_frac1.0_seed2.json

@@ -1,0 +1,9 @@
+# raw data and big files (download with the steps in README)
+images.tar
+Images/
+data/
+checkpoints/
+# misc
+__pycache__/
+.pytest_cache/
+.DS_Store

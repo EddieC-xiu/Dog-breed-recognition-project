@@ -1,0 +1,59 @@
+方法 B: 981,802 个参数，其中 981,802 个参与训练
+训练图片 629 张，augment=False，设备 mps
+epoch  1  train loss 2.306 acc 0.167  |  val loss 2.334 acc 0.126 *
+epoch  2  train loss 2.145 acc 0.194  |  val loss 2.147 acc 0.178 *
+epoch  3  train loss 2.110 acc 0.167  |  val loss 2.132 acc 0.185 *
+epoch  4  train loss 2.075 acc 0.219  |  val loss 2.110 acc 0.185
+epoch  5  train loss 2.028 acc 0.231  |  val loss 2.142 acc 0.233 *
+epoch  6  train loss 2.037 acc 0.232  |  val loss 2.161 acc 0.226
+epoch  7  train loss 2.024 acc 0.224  |  val loss 2.153 acc 0.200
+epoch  8  train loss 2.003 acc 0.240  |  val loss 2.110 acc 0.222
+epoch  9  train loss 1.951 acc 0.281  |  val loss 2.176 acc 0.196
+epoch 10  train loss 1.945 acc 0.275  |  val loss 2.141 acc 0.211
+epoch 11  train loss 1.898 acc 0.310  |  val loss 2.204 acc 0.211
+epoch 12  train loss 1.896 acc 0.294  |  val loss 2.180 acc 0.230
+epoch 13  train loss 1.839 acc 0.331  |  val loss 2.205 acc 0.204
+epoch 14  train loss 1.841 acc 0.304  |  val loss 2.249 acc 0.222
+epoch 15  train loss 1.796 acc 0.353  |  val loss 2.020 acc 0.252 *
+epoch 16  train loss 1.725 acc 0.369  |  val loss 2.462 acc 0.207
+epoch 17  train loss 1.750 acc 0.323  |  val loss 2.278 acc 0.211
+epoch 18  train loss 1.685 acc 0.380  |  val loss 2.015 acc 0.263 *
+epoch 19  train loss 1.694 acc 0.385  |  val loss 1.953 acc 0.237
+epoch 20  train loss 1.631 acc 0.396  |  val loss 2.002 acc 0.300 *
+epoch 21  train loss 1.597 acc 0.412  |  val loss 3.080 acc 0.189
+epoch 22  train loss 1.566 acc 0.418  |  val loss 2.189 acc 0.241
+epoch 23  train loss 1.498 acc 0.461  |  val loss 1.963 acc 0.278
+epoch 24  train loss 1.498 acc 0.445  |  val loss 1.969 acc 0.263
+epoch 25  train loss 1.451 acc 0.471  |  val loss 3.001 acc 0.178
+epoch 26  train loss 1.470 acc 0.445  |  val loss 2.223 acc 0.256
+epoch 27  train loss 1.390 acc 0.509  |  val loss 2.040 acc 0.304 *
+epoch 28  train loss 1.359 acc 0.501  |  val loss 2.096 acc 0.293
+epoch 29  train loss 1.306 acc 0.531  |  val loss 2.303 acc 0.263
+epoch 30  train loss 1.252 acc 0.542  |  val loss 1.930 acc 0.319 *
+epoch 31  train loss 1.293 acc 0.536  |  val loss 2.166 acc 0.293
+epoch 32  train loss 1.235 acc 0.553  |  val loss 3.116 acc 0.200
+epoch 33  train loss 1.237 acc 0.566  |  val loss 2.210 acc 0.281
+epoch 34  train loss 1.181 acc 0.577  |  val loss 2.066 acc 0.259
+epoch 35  train loss 1.114 acc 0.606  |  val loss 2.590 acc 0.233
+epoch 36  train loss 1.037 acc 0.623  |  val loss 2.287 acc 0.293
+epoch 37  train loss 1.023 acc 0.647  |  val loss 2.347 acc 0.267
+epoch 38  train loss 1.009 acc 0.634  |  val loss 3.240 acc 0.300
+epoch 39  train loss 0.932 acc 0.685  |  val loss 2.107 acc 0.274
+epoch 40  train loss 0.947 acc 0.668  |  val loss 2.214 acc 0.270
+
+最好的 epoch: 30（val acc 0.319），训练用时 115s
+测试集准确率: 0.252   macro precision 0.290  macro recall 0.254
+
+各品种 recall（被认对的比例）:
+  golden_retriever     0.05
+  pug                  0.10
+  malamute             0.15
+  Shih-Tzu             0.16
+  Labrador_retriever   0.19
+  Siberian_husky       0.21
+  Norfolk_terrier      0.35
+  Norwich_terrier      0.36
+  Eskimo_dog           0.45
+  Lhasa                0.54
+
+结果已保存: results/B_aug0_frac0.5_seed1.json
